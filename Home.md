@@ -11,9 +11,9 @@ Options           | Description               | More Info
 `-f`, `--colleges`    | College sports            | Pulled from Wikipedia
 `-l`, `--landmarks`   | Landmarks                 | Pulled from Wikipedia
 `-v`, `--language`    | Most popular language(s)  | Munged using Hunspell: http://hunspell.github.io/
-`-N`, `--all-names`   | First and last names      |
-`-G`, `--first-names` | First names               |
-`-L`, `--last-names`  | Last names                |
+`-N`, `--all-names`   | First and last names      | Pulled from U.S. Census
+`-G`, `--first-names` | First names               | Pulled from U.S. Census
+`-L`, `--last-names`  | Last names                | Pulled from U.S. Census
 `-p`, `--phone`       | Area codes                | Pulled from U.S. Census
 `-r`, `--roads`       | Road names                | Pulled from OpenStreetMap
 `-g`, `--religion`    | Popular religious text(s) | Pulled from Project Gutenburg: http://www.gutenberg.org/
