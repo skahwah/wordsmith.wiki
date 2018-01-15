@@ -1,4 +1,4 @@
-Welcome to the wordsmith wiki!
+Just a quick reference to explain data sources for each attribute.
 
 # Attributes
 
